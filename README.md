@@ -46,12 +46,15 @@ Disfruto los desafíos, explorar tecnologías nuevas y mejorar cada día tanto e
 ### 🚀 Despliegue y herramientas
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-<!--
 ## 📌 Proyectos destacados
+
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| [nombre](https://github.com/Jheremy-Conca/repo) | Qué hace, en una línea | Vue, Node, PostgreSQL |
--->
+| [**Reservafy**](https://github.com/Jheremy-Conca/reservafy) · [demo](https://frontend-xi-cyan-95.vercel.app) | SaaS multi-tenant de reservas de citas online para negocios de servicios, con pagos por MercadoPago | Nuxt 3, Node/Express, Prisma |
+| [**Gestión de roles**](https://github.com/Jheremy-Conca/gestion-roles) | Sistema full-stack de gestión de roles y usuarios | Vue, Node |
+| [**Sistema de autenticación**](https://github.com/Jheremy-Conca/Sistema-de-Autenticacion-con-Next.js-Prisma-y-Supabase) · [demo](https://sistema-de-autenticacion-con-next-js-prisma-y-supabase.vercel.app) | Autenticación de usuarios con Next.js, Prisma y Supabase | Next.js, Prisma, Supabase |
+| [**E-commerce**](https://github.com/Jheremy-Conca/ECOMMERCE) · [demo](https://ecommerce-seven-theta-17.vercel.app) | Tienda en línea | Vue |
+| [**Consultorio Obstétrico**](https://github.com/Jheremy-Conca/Consultorio-Obst-trico) · [demo](https://consultorio-obst-trico.vercel.app) | Aplicación web para un consultorio | Vue |
 
 ## 📊 GitHub Stats
 
