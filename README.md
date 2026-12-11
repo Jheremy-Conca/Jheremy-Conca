@@ -11,20 +11,20 @@
 
 ---
 
-## 📜 Historia del personaje
+## 💫 Sobre mí
 
 Tengo 22 años, soy egresado de **Computación e Informática** y actualmente estudio **Ingeniería de Sistemas**. Me gusta construir aplicaciones full-stack de principio a fin: desde la idea hasta el despliegue.
 
 Disfruto los desafíos, explorar tecnologías nuevas y mejorar cada día tanto en habilidades técnicas como blandas.
 
-## ⚔️ Habilidades pasivas
+## 🚀 Mis fortalezas
 
 - ✔️ Aprendizaje rápido y adaptación a nuevas tecnologías
 - ✔️ Autonomía para llevar un proyecto de la idea al despliegue
 - ✔️ Compromiso con la calidad, los detalles y las buenas prácticas
 - ✔️ Mejora continua y crecimiento profesional
 
-## 🌱 Entrenando ahora
+## 🌱 Actualmente estoy aprendiendo
 
 | Área | Tecnologías |
 |------|-------------|
@@ -33,10 +33,10 @@ Disfruto los desafíos, explorar tecnologías nuevas y mejorar cada día tanto e
 | Base de datos | PostgreSQL + PostGIS (datos geoespaciales) |
 | ORMs | Prisma y Sequelize |
 
-## 🎒 Inventario (Tech Stack)
+## 💻 Tech Stack
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Hoja de personaje" width="100%">
+  <img src="assets/stats.svg" alt="Habilidades técnicas" width="100%">
 </p>
 
 ### 🎨 Frontend
@@ -51,21 +51,21 @@ Disfruto los desafíos, explorar tecnologías nuevas y mejorar cada día tanto e
 ### 🚀 Despliegue y herramientas
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-## 🗺️ Misiones
+## 📌 Proyectos destacados
 
-### 👑 Misión principal: Sistema de Etiquetado v2 · Excellence Chemical S.A.C.
+### 🏭 Proyecto principal: Sistema de Etiquetado v2 · Excellence Chemical S.A.C.
 Plataforma de etiquetado industrial en producción para **Excellence Chemical S.A.C.**: API REST, panel administrativo y un agente de impresión local que genera e imprime las etiquetas.
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt_4-002E3B?style=flat-square&logo=nuxt.js&logoColor=00DC82) ![Vue.js](https://img.shields.io/badge/Vue_3-35495e?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 [Backend](https://github.com/ExcellenceChemical-Sistemas/Sistema-de-Etiquetado-v2-Backend) · [Frontend](https://github.com/ExcellenceChemical-Sistemas/Sistema-de-Etiquetado-v2-Frontend) · [Agente de impresión](https://github.com/ExcellenceChemical-Sistemas/agente-impresion)
 
-### 🎮 Misión en curso: El Peregrino
+### 🎮 El Peregrino *(en desarrollo)*
 Juego de aventura en pixel art hecho con **Phaser 3** para estudiar la doctrina adventista y los libros de Elena G. de White: cada nivel pide leer, razonar y defender lo leído frente a un jefe. Se instala como app desde el móvil y funciona sin conexión.
 
 [▶ Jugar](https://jheremy-conca.github.io/PEREGRINO/) · [Código](https://github.com/Jheremy-Conca/PEREGRINO)
 
-### 🧩 Misiones secundarias
+### 🧩 Otros proyectos
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
@@ -75,7 +75,7 @@ Juego de aventura en pixel art hecho con **Phaser 3** para estudiar la doctrina 
 | [**Sales Live Dashboard**](https://github.com/Jheremy-Conca/sales-live-dashboard) | Dashboard de ventas en tiempo real con WebSockets | Vue 3, Chart.js, Socket.IO, Prisma |
 | [**Gestión de roles**](https://github.com/Jheremy-Conca/gestion-roles) | Gestión de usuarios, roles y permisos con JWT | Vue 3, Express, PostgreSQL |
 
-## 📊 Estadísticas de jugador
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.shion.dev/api?username=Jheremy-Conca&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub stats" />
@@ -88,6 +88,6 @@ Juego de aventura en pixel art hecho con **Phaser 3** para estudiar la doctrina 
 ---
 
 <p align="center">
-  💬 ¿Aceptas la misión? ¡Escríbeme!<br>
+  💬 ¿Tienes una idea o un proyecto? ¡Escríbeme!<br>
   <img src="https://komarev.com/ghpvc/?username=Jheremy-Conca&icon=0&color=0" alt="Visitas" />
 </p>
