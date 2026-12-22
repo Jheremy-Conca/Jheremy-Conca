@@ -50,3 +50,13 @@ Ahora me enfoco en **NestJS con TypeScript**, **Supabase**, **apps PWA que funci
 | 🎮 **El Peregrino** *(en desarrollo)*<br>[Jugar](https://jheremy-conca.github.io/PEREGRINO/) · [Código](https://github.com/Jheremy-Conca/PEREGRINO) | Juego pixel art para estudiar doctrina adventista, instalable y sin conexión | Phaser 3, Nuxt |
 
 **Otros:** [Reservafy](https://github.com/Jheremy-Conca/reservafy) · [E-commerce](https://github.com/Jheremy-Conca/ECOMMERCE) · [Cercaya](https://github.com/Jheremy-Conca/cercaya) · [Sales Live Dashboard](https://github.com/Jheremy-Conca/sales-live-dashboard)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="profile-summary-card-output/github_dark/0-profile-details.svg" alt="Actividad en GitHub" width="100%">
+</p>
+<p align="center">
+  <img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos por lenguaje" width="49%">
+  <img src="profile-summary-card-output/github_dark/3-stats.svg" alt="Estadísticas" width="49%">
+</p>
