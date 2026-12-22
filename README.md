@@ -12,9 +12,13 @@
 
 ## 💫 Sobre mí
 
+<img src="assets/avatar.svg" alt="Jheremy William" width="230" align="right">
+
 Tengo 22 años, soy egresado de **Computación e Informática** y estudio **Ingeniería de Sistemas**. Construyo aplicaciones full-stack de principio a fin, y varias ya resuelven problemas de negocios reales: etiquetado industrial, cobranza a cuotas y pedidos en cafeterías.
 
 Ahora me enfoco en **NestJS con TypeScript**, **Supabase**, **apps PWA que funcionan sin conexión** y **pruebas automatizadas**.
+
+<br clear="right">
 
 ## 💻 Tecnologías
 
