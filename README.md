@@ -18,6 +18,12 @@ Tengo 22 años, soy egresado de **Computación e Informática** y estudio **Inge
 
 Ahora me enfoco en **NestJS con TypeScript**, **Supabase**, **apps PWA que funcionan sin conexión** y **pruebas automatizadas**.
 
+- 🛠️ Me gusta construir herramientas que la gente use en su día a día, en el celular y con mala señal
+- 🎮 En mis ratos libres desarrollo **El Peregrino**, un juego pixel art hecho con Phaser
+- 🇵🇪 Vivo en Lima, Perú
+- 🤝 Abierto a trabajos, prácticas y proyectos freelance
+- 📫 Escríbeme a **concajheremy@gmail.com**
+
 <br clear="right">
 
 ## 💻 Tecnologías
