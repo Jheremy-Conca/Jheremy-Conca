@@ -43,17 +43,10 @@ Ahora me enfoco en **NestJS con TypeScript**, **Supabase**, **apps PWA que funci
 
 | Proyecto | Qué hace | Stack |
 |----------|----------|-------|
-| 🏭 **Etiquetado v2 · Excellence Chemical**<br>[API](https://github.com/ExcellenceChemical-Sistemas/Sistema-de-Etiquetado-v2-Backend) · [Web](https://github.com/ExcellenceChemical-Sistemas/Sistema-de-Etiquetado-v2-Frontend) · [Agente](https://github.com/ExcellenceChemical-Sistemas/agente-impresion) | Sistema en producción que genera e imprime etiquetas industriales en una impresora Epson | NestJS, Prisma, Nuxt 4 |
+| 🏭 **Sistema de Gestión · Excellence Chemical**<br>[API](https://github.com/ExcellenceChemical-Sistemas/Sistema-de-Etiquetado-v2-Backend) · [Web](https://github.com/ExcellenceChemical-Sistemas/Sistema-de-Etiquetado-v2-Frontend) · [Agente](https://github.com/ExcellenceChemical-Sistemas/agente-impresion) | Sistema en producción: etiquetado de insumos con QR, documentación ISO y KPIs, pedidos, cotizaciones y usuarios | NestJS, Prisma, Nuxt 4 |
 | 💳 **Cuotero**<br>[API](https://github.com/Jheremy-Conca/Cuotero-backend) · [Web](https://github.com/Jheremy-Conca/Cuotero-frontend) | Cobranza de ventas a cuotas para una tienda: PWA para cobrar en la calle, funciona sin conexión | Nuxt 4, Hono, Cloudflare, Supabase |
 | 💰 **Finanzas**<br>[API](https://github.com/Jheremy-Conca/-App-personal-finanzas-backend) · [Web](https://github.com/Jheremy-Conca/-App-personal-finanzas-frontend) | App de finanzas personales con metas, fondos de ahorro y 159 pruebas | NestJS, TypeScript, Prisma, Nuxt 4 |
 | ☕ **Café Central**<br>[API](https://github.com/Jheremy-Conca/cafeteria-backend) · [Web](https://github.com/Jheremy-Conca/cafeteria-frontend) | Pedidos por QR desde la mesa, pago con Yape o Plin y paneles en tiempo real | NestJS, Supabase Realtime, Nuxt UI |
 | 🎮 **El Peregrino** *(en desarrollo)*<br>[Jugar](https://jheremy-conca.github.io/PEREGRINO/) · [Código](https://github.com/Jheremy-Conca/PEREGRINO) | Juego pixel art para estudiar doctrina adventista, instalable y sin conexión | Phaser 3, Nuxt |
 
 **Otros:** [Reservafy](https://github.com/Jheremy-Conca/reservafy) · [E-commerce](https://github.com/Jheremy-Conca/ECOMMERCE) · [Cercaya](https://github.com/Jheremy-Conca/cercaya) · [Sales Live Dashboard](https://github.com/Jheremy-Conca/sales-live-dashboard)
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.shion.dev/api?username=Jheremy-Conca&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jheremy-Conca&theme=dark&hide_border=false&layout=compact" alt="Lenguajes principales" />
-</p>
