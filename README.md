@@ -73,3 +73,8 @@ Ahora me enfoco en **NestJS con TypeScript**, **Supabase**, **apps PWA que funci
   <img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos por lenguaje" width="49%">
   <img src="profile-summary-card-output/github_dark/3-stats.svg" alt="Estadísticas" width="49%">
 </p>
+
+<p align="center">
+  <img src="assets/sticker.png" alt="Jheremy en versión caricatura" width="140"><br>
+  <sub>¡Gracias por pasar! 👋</sub>
+</p>
